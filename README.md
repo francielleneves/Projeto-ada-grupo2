@@ -316,3 +316,4 @@ Modelo relacional, transação com rollback e como instalar e rodar o banco: [do
 ## 14. Referência
 
 Ada Tech, *Projeto Integrador, Atividade Principal 2: Um sistema com estruturas de dados*, módulo Fundamentos de JavaScript.
+<3
